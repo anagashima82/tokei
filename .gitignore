@@ -1,0 +1,26 @@
+# セッション・認証情報
+.flea-market-sessions/
+*_state.json
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# 環境
+.env
+.venv/
+venv/
+
+# ダウンロードZIP
+drive-download-*.zip
